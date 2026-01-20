@@ -1,0 +1,7 @@
+CorrelationId: b18c09cc-d9e4-4dd9-9608-d3d418a35580
+UTC DateTime: 11/25/2025 20:34:54
+
+The following files/folders have not been downloaded
+0. farmacia/build/classes/.netbeans_automatic_build
+1. farmacia/build/classes/.netbeans_update_resources
+2. farmacia/nbproject/private/config.properties
